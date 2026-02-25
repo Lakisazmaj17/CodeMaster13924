@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Autor sajta CodeMaster - IT kursevi">
+    <meta name="keywords" content="IT, kursevi, online, programiranje">
+    <meta name="author" content="Tvoje Ime">
+    <title>CodeMaster - Prijava</title>
+    <link rel="icon" type="images/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <nav class="navbar">
+        <div class="logo">
+                <img src="images/logosajta.png" alt="Logo sajta">
+                <span>Postani Code Master</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="kursevi.html">Kursevi</a></li>
+            <li><a href="autor.html">Autor</a></li>
+            <li><a href="dokumentacija.pdf" target="_blank">Dokumentacija</a></li>
+            <li><a href="CodeMaster.zip" download>Preuzmi ZIP</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section class="prijava">
+        <h1>Kreni sa učenjem danas!</h2>
+        <form id="prijava-form">
+            <label for="ime">Ime i prezime:</label>
+            <input type="text" id="ime" name="ime" placeholder="Unesite Vaše ime i prezime" required>
+            <span class="error" id="error-ime"></span>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Unesite Vaš email" required>
+            <span class="error" id="error-email"></span>
+
+            <label for="kurs">Kurs:</label>
+            <select id="kurs" name="kurs" required>
+                <option value="odaberi">Odaberite kurs</option>
+                <option value="web">Web Dizajn</option>
+                <option value="python">Python Programiranje</option>
+                <option value="cyber">Cyber Security</option>
+                <option value="java">Java Programiranje</option>
+                <option value="uiux">UI/UX Dizajn</option>
+                <option value="data">Data Science</option>
+            </select>
+            <span class="error" id="error-kurs"></span>
+
+            <label>Nivo:</label>
+            <div class="radio-group">
+                <input type="radio" name="nivo" value="pocetnik"> Početnik
+                <input type="radio" name="nivo" value="srednji"> Srednji
+                <input type="radio" name="nivo" value="napredni"> Napredni
+            </div>
+            <span class="error" id="error-nivo"></span>
+
+            <label for="poruka">Poruka:</label>
+            <textarea id="poruka" name="poruka" placeholder="Vaša poruka..."></textarea>
+
+            <button type="submit">Prijavi se</button>
+        </form>
+        <div id="form-msg" class="success-msg">
+        </div>
+    </section>
+</main>
+    <footer>
+        <div class="footer-links">
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="kursevi.html">Kursevi</a></li>
+                <li><a href="autor.html">Autor</a></li>
+                <li><a href="dokumentacija.pdf" target="_blank">Dokumentacija</a></li>
+                <li><a href="CodeMaster.zip" download>Preuzmi ZIP</a></li>
+            </ul>
+        </div>
+        <div class="footer-social">
+            <a href="https://www.facebook.com/?locale=sr_RS">Facebook</a> | 
+            <a href="https://www.instagram.com">Instagram</a> | 
+            <a href="https://rs.linkedin.com">LinkedIn</a>
+        </div>
+        <p>© 2026 IT Akademija | Sva prava zadržana</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
